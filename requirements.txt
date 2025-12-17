@@ -1,0 +1,7 @@
+fastapi
+pydantic
+python-dotenv
+cohere
+qdrant-client
+google-generativeai
+uvicorn
